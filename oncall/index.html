@@ -26,6 +26,8 @@
         .version { color: #2E7D32; font-weight: bold; font-size: 1.1em; }
         .play-badge { display: inline-block; margin: 8px 0 4px; }
         .play-badge img { width: 320px; max-width: 100%; height: auto; display: block; }
+        .share-btn { display: inline-block; margin: 2px 0 10px; background: #003087; color: #fff; padding: 12px 22px; border-radius: 28px; text-decoration: none; font-weight: 700; font-size: 1.05em; box-shadow: 0 2px 8px rgba(0,48,135,0.25); }
+        .share-btn:focus { outline: 2px solid #003087; outline-offset: 2px; }
         .note { color: #555; font-size: 0.95em; margin: 4px 0 20px; }
         .apk-section { margin-top: 8px; }
         .apk-link { display: inline-block; color: #003087; font-weight: 600; font-size: 1.05em; margin: 8px 0; }
@@ -49,6 +51,8 @@
 
     <a class="play-badge en" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="google-play-badge-en.png" alt="Get it on Google Play" width="646" height="250"></a>
     <a class="play-badge af" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="google-play-badge-af.png" alt="Kry dit op Google Play" width="646" height="250"></a>
+    <a class="share-btn en" href="https://wa.me/?text=Get%20OnCall%20Port%20Alfred%3A%20emergency%20numbers%2C%20local%20businesses%20and%20the%20community%20chat%20on%20your%20phone.%20Please%20share%20to%20all%20in%20Port%20Alfred.%20https%3A%2F%2Fpayrollontherun.com%2Foncall%3Fv%3D2" onclick="return shareOnCall(event, 'en')">Share with everyone in Port Alfred</a>
+    <a class="share-btn af" href="https://wa.me/?text=Kry%20OnCall%20Port%20Alfred%3A%20noodnommers%2C%20plaaslike%20besighede%20en%20die%20gemeenskapsklets%20op%20jou%20foon.%20Deel%20asseblief%20met%20almal%20in%20Port%20Alfred.%20https%3A%2F%2Fpayrollontherun.com%2Foncall%3Fv%3D2" onclick="return shareOnCall(event, 'af')">Deel met almal in Port Alfred</a>
     <p class="note en">Android only. If this page opened inside WhatsApp, open it in Chrome. After it installs, open the app once.</p>
     <p class="note af">Slegs Android. As hierdie bladsy in WhatsApp oopgemaak het, maak dit in Chrome oop. Maak die toep een keer oop nadat dit installeer is.</p>
 
@@ -79,6 +83,18 @@
 
     <div class="support">OnCall Port Alfred · PATAX (PA Tax Practitioners) · oncall@patax.co.za</div>
     <script>
+
+    function shareOnCall(e, lang){
+        var inWA = /WhatsApp/i.test(navigator.userAgent || '');
+        if (inWA || !navigator.share) return true;
+        e.preventDefault();
+        var href = e.currentTarget.getAttribute('href');
+        var text = (lang === 'af')
+            ? 'Kry OnCall Port Alfred: noodnommers, plaaslike besighede en die gemeenskapsklets op jou foon. Deel asseblief met almal in Port Alfred. https://payrollontherun.com/oncall?v=2'
+            : 'Get OnCall Port Alfred: emergency numbers, local businesses and the community chat on your phone. Please share to all in Port Alfred. https://payrollontherun.com/oncall?v=2';
+        navigator.share({ title: 'OnCall Port Alfred', text: text }).catch(function(){ window.location.href = href; });
+        return false;
+    }
     function setLang(l){
         document.body.classList.toggle('af', l==='af');
         document.documentElement.lang = l;
