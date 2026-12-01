@@ -1,108 +1,341 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="af" data-lang="af">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OnCall Port Alfred – Download</title>
-    <meta name="description" content="OnCall Port Alfred: emergency numbers, local businesses and the community chat. Android download.">
-    <link rel="icon" type="image/png" href="/favicon.png">
-    <link rel="canonical" href="https://payrollontherun.com/oncall/">
-    <meta property="og:title" content="OnCall Port Alfred">
-    <meta property="og:description" content="Emergency numbers, local businesses and the community chat on your phone.">
-    <meta property="og:image" content="https://payrollontherun.com/oncall/og-oncall-1200x630.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:type" content="image/png">
-    <meta property="og:url" content="https://payrollontherun.com/oncall/">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="OnCall Port Alfred">
-    <meta name="twitter:description" content="Emergency numbers, local businesses and the community chat on your phone.">
-    <meta name="twitter:image" content="https://payrollontherun.com/oncall/og-oncall-1200x630.png">
-    <style>
-        body { font-family: 'Segoe UI', Tahoma, sans-serif; line-height: 1.6; color: #333; max-width: 800px; margin: 0 auto; padding: 20px; background-color: #f9f9f9; }
-        h1 { color: #003087; margin-bottom: 5px; text-transform: uppercase; letter-spacing: 1px; }
-        h2 { color: #003087; margin-top: 30px; }
-        .version { color: #2E7D32; font-weight: bold; font-size: 1.1em; }
-        .play-badge { display: inline-block; margin: 8px 0 4px; }
-        .play-badge img { width: 320px; max-width: 100%; height: auto; display: block; }
-        .share-btn { display: inline-block; margin: 2px 0 10px; background: #003087; color: #fff; padding: 12px 22px; border-radius: 28px; text-decoration: none; font-weight: 700; font-size: 1.05em; box-shadow: 0 2px 8px rgba(0,48,135,0.25); }
-        .share-btn:focus { outline: 2px solid #003087; outline-offset: 2px; }
-        .note { color: #555; font-size: 0.95em; margin: 4px 0 20px; }
-        .apk-section { margin-top: 8px; }
-        .apk-link { display: inline-block; color: #003087; font-weight: 600; font-size: 1.05em; margin: 8px 0; }
-        .step { background: white; border-radius: 10px; padding: 16px 20px; margin: 14px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.06); }
-        .step h3 { margin-top: 0; color: #003087; font-size: 1.15em; }
-        .sha { font-family: Consolas, monospace; font-size: 0.85em; word-break: break-all; background: #eef2f8; padding: 8px 10px; border-radius: 6px; }
-        .warning-box { background: #fff3e0; border: 1px solid #ffe0b2; padding: 16px 20px; border-radius: 8px; margin-top: 24px; }
-        .support { margin-top: 50px; text-align: center; font-size: 0.9em; border-top: 1px solid #ddd; padding-top: 20px; color: #777; }
-        .langbar { text-align: right; font-size: 0.9em; }
-        .langbar button { background: none; border: 1px solid #003087; color: #003087; border-radius: 14px; padding: 3px 12px; margin-left: 4px; cursor: pointer; }
-        .langbar button.on { background: #003087; color: #fff; }
-        body.af .en, body:not(.af) .af { display: none; }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Port Alfred OnCall – noodnommers, plaaslike besighede en buurtklets</title>
+<meta name="description" content="Port Alfred OnCall: noodnommers, plaaslike besighede en 'n buurtklets op jou foon. Gratis op Google Play. Emergency numbers, local businesses and a community chat on your phone. Free on Google Play.">
+<meta name="theme-color" content="#0b1b40">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="img/icon-192.png">
+<link rel="canonical" href="https://payrollontherun.com/oncall/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Port Alfred OnCall">
+<meta property="og:title" content="Port Alfred OnCall">
+<meta property="og:description" content="Noodnommers, plaaslike besighede en 'n buurtklets op jou foon. · Emergency numbers, local businesses and a community chat on your phone.">
+<meta property="og:image" content="https://payrollontherun.com/oncall/og-oncall.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:alt" content="Port Alfred OnCall-logo en 'n skermskoot van die toep se tuisskerm">
+<meta property="og:url" content="https://payrollontherun.com/oncall/">
+<meta property="og:locale" content="af_ZA">
+<meta property="og:locale:alternate" content="en_ZA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Port Alfred OnCall">
+<meta name="twitter:description" content="Noodnommers, plaaslike besighede en 'n buurtklets op jou foon. · Emergency numbers, local businesses and a community chat on your phone.">
+<meta name="twitter:image" content="https://payrollontherun.com/oncall/og-oncall.png">
+<script>
+(function(){try{var l=localStorage.getItem('oncall_lang');if(l==='en'||l==='af'){document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;}}catch(e){}})();
+</script>
+<style>
+:root{--navy:#0b1b40;--navy2:#13295c;--teal:#2ec4b6;--teal-d:#1f9d92;--ink:#14213d;--muted:#5a6680;--bg:#f4f7fb;--card:#fff;--r:18px}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:17px}
+html[data-lang="en"] .af,html:not([data-lang="en"]) .en{display:none!important}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--teal-d)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+/* header */
+.top{background:var(--navy);color:#fff}
+.bar{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:1rem}
+.brand img{width:36px;height:36px;border-radius:9px}
+.lang{display:flex;border:1.5px solid var(--teal);border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-size:.85rem;font-weight:700;background:transparent;color:#fff;border:0;padding:6px 14px;cursor:pointer;min-width:48px}
+html:not([data-lang="en"]) .lang .b-af,html[data-lang="en"] .lang .b-en{background:var(--teal);color:var(--navy)}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;padding:18px 0 40px;overflow:hidden}
+.hero-grid{display:grid;gap:28px;align-items:center}
+.hero-logo{width:84px;height:84px;border-radius:20px;margin-bottom:14px;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.hero h1{font-size:2.2rem;line-height:1.1;margin:0 0 12px;letter-spacing:-.5px}
+.hero h1 span{color:var(--teal)}
+.lead{font-size:1.15rem;margin:0 0 20px;color:#e3e9f5}
+.play{display:inline-block;border-radius:14px;transition:transform .15s}
+.play:hover,.play:focus{transform:scale(1.03)}
+.play img{width:280px;max-width:100%}
+.facts{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{background:rgba(46,196,182,.16);border:1px solid rgba(46,196,182,.5);color:#dff7f4;font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:999px}
+.hero-shot{justify-self:center}
+.phone{background:#050c1e;border-radius:34px;padding:10px;box-shadow:0 18px 50px rgba(0,0,0,.45);max-width:240px}
+.biz{display:grid;gap:22px;align-items:start}
+.biz-shot{max-width:240px;background:#050c1e;border-radius:18px;padding:6px;box-shadow:0 10px 30px rgba(11,27,64,.25)}
+.biz-shot img{border-radius:13px}
+.cap{font-size:.82rem;color:var(--muted);margin:8px 0 0;max-width:240px}
+.phone img{border-radius:25px}
+/* sections */
+section{padding:44px 0}
+h2{font-size:1.65rem;line-height:1.2;margin:0 0 8px;color:var(--navy)}
+.sub{color:var(--muted);margin:0 0 24px}
+.feat{display:grid;gap:22px}
+.card{background:var(--card);border-radius:var(--r);box-shadow:0 4px 18px rgba(11,27,64,.08);overflow:hidden}
+.f-card{display:grid;grid-template-columns:120px 1fr;gap:16px;padding:16px;align-items:start}
+.f-card .ph{background:#050c1e;border-radius:16px;padding:4px}
+.f-card .ph img{border-radius:12px}
+.f-card h3{margin:2px 0 6px;font-size:1.15rem;color:var(--navy)}
+.f-card p{margin:0 0 8px;font-size:.97rem}
+.f-card .small{font-size:.85rem;color:var(--muted)}
+.icon-dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--teal);margin-right:8px;vertical-align:middle}
+.extras{display:grid;gap:14px;margin-top:22px}
+.extras .card{padding:16px 18px}
+.extras h3{margin:0 0 4px;font-size:1.05rem;color:var(--navy)}
+.extras p{margin:0;font-size:.95rem}
+/* who */
+.who{background:var(--navy);color:#fff}
+.who h2{color:#fff}
+.who p{color:#dbe3f2;margin:0 0 18px;max-width:720px}
+.who .play img{width:220px}
+/* business */
+.prices{display:grid;gap:14px;margin:18px 0}
+.price{padding:18px 20px;border-top:5px solid var(--teal)}
+.price .t{font-weight:700;color:var(--navy)}
+.price .amt{font-size:1.9rem;font-weight:800;color:var(--navy);margin:4px 0 0}
+.price .amt small{font-size:.95rem;font-weight:600;color:var(--muted)}
+.price .d{font-size:.9rem;color:var(--muted);margin:6px 0 0}
+.note{font-size:.9rem;color:var(--muted)}
+.btn{display:inline-block;background:var(--teal);color:var(--navy);font-weight:800;text-decoration:none;padding:14px 24px;border-radius:999px;margin:6px 8px 6px 0}
+.btn.alt{background:transparent;border:2px solid var(--navy);color:var(--navy)}
+/* advanced */
+details{background:var(--card);border-radius:var(--r);box-shadow:0 2px 10px rgba(11,27,64,.06);padding:4px 18px}
+summary{cursor:pointer;font-weight:700;color:var(--navy);padding:12px 0;font-size:1rem}
+details[open] summary{border-bottom:1px solid #e3e8f0;margin-bottom:12px}
+details p,details li{font-size:.92rem}
+details ol{padding-left:20px}
+.sha{font-family:ui-monospace,Consolas,Menlo,monospace;font-size:.8rem;word-break:break-all;background:#eef2f8;padding:8px 10px;border-radius:8px}
+.apk{display:inline-block;font-weight:700;margin:4px 0 8px}
+/* footer */
+footer{background:var(--navy);color:#b9c5dc;font-size:.88rem;padding:26px 0 34px}
+footer a{color:#fff}
+footer p{margin:4px 0}
+.share{display:inline-block;margin-top:14px;color:#fff;border:1.5px solid var(--teal);padding:9px 18px;border-radius:999px;text-decoration:none;font-weight:700}
+@media(min-width:760px){
+ body{font-size:18px}
+ .hero{padding:30px 0 60px}
+ .hero-grid{grid-template-columns:1.2fr .8fr}
+ .hero h1{font-size:3rem}
+ .play img{width:320px}
+ .phone{max-width:300px}
+ .feat{grid-template-columns:1fr 1fr 1fr}
+ .f-card{grid-template-columns:1fr;padding:0 0 18px}
+ .f-card .ph{border-radius:0;padding:0;background:#e9eef6}
+ .f-card .ph img{border-radius:0;max-height:440px;width:auto;margin:16px auto 0;border-radius:16px;box-shadow:0 6px 18px rgba(11,27,64,.18)}
+ .f-card .tx{padding:0 18px}
+ .extras{grid-template-columns:1fr 1fr 1fr}
+ .prices{grid-template-columns:1fr 1fr 1fr}
+ .biz{grid-template-columns:1fr 240px}
+}
+</style>
 </head>
 <body>
-    <div class="langbar"><button id="b-en" class="on" onclick="setLang('en')">English</button><button id="b-af" onclick="setLang('af')">Afrikaans</button></div>
-    <h1>OnCall Port Alfred</h1>
-    <p class="version">Android 0.4.24 (versionCode 36)</p>
-    <p class="en">Emergency numbers, local businesses and the community chat on your phone.</p>
-    <p class="af">Noodnommers, plaaslike besighede en die buurtklets op jou foon.</p>
 
-    <a class="play-badge en" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="google-play-badge-en.png" alt="Get it on Google Play" width="646" height="250"></a>
-    <a class="play-badge af" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="google-play-badge-af.png" alt="Kry dit op Google Play" width="646" height="250"></a>
-    <a class="share-btn en" href="https://wa.me/?text=Get%20OnCall%20Port%20Alfred%3A%20emergency%20numbers%2C%20local%20businesses%20and%20the%20community%20chat%20on%20your%20phone.%20Please%20share%20to%20all%20in%20Port%20Alfred.%20https%3A%2F%2Fpayrollontherun.com%2Foncall%3Fv%3D2" onclick="return shareOnCall(event, 'en')">Share with everyone in Port Alfred</a>
-    <a class="share-btn af" href="https://wa.me/?text=Kry%20OnCall%20Port%20Alfred%3A%20noodnommers%2C%20plaaslike%20besighede%20en%20die%20gemeenskapsklets%20op%20jou%20foon.%20Deel%20asseblief%20met%20almal%20in%20Port%20Alfred.%20https%3A%2F%2Fpayrollontherun.com%2Foncall%3Fv%3D2" onclick="return shareOnCall(event, 'af')">Deel met almal in Port Alfred</a>
-    <p class="note en">Android only. If this page opened inside WhatsApp, open it in Chrome. After it installs, open the app once.</p>
-    <p class="note af">Slegs Android. As hierdie bladsy in WhatsApp oopgemaak het, maak dit in Chrome oop. Maak die toep een keer oop nadat dit installeer is.</p>
+<header class="top">
+ <div class="wrap bar">
+  <a class="brand" href="#top"><img src="img/icon-96.webp" width="36" height="36" alt="">Port Alfred OnCall</a>
+  <div class="lang" role="group" aria-label="Taal / Language">
+   <button type="button" class="b-af" onclick="setLang('af')" lang="af">AF</button>
+   <button type="button" class="b-en" onclick="setLang('en')" lang="en">EN</button>
+  </div>
+ </div>
+</header>
 
-    <div class="apk-section">
-    <a class="apk-link" href="https://github.com/pzpieterse/payrollontherun/releases/download/v0.4.24-oncall/PortAlfredOnCall-0.4.24.apk"><span class="en">Download APK direct (advanced)</span><span class="af">Laai APK direk af (gevorderd)</span></a>
-    <p><span class="en">Size</span><span class="af">Grootte</span>: 11.9 MB · SHA-256:</p>
-    <p class="sha">52e046a458a9f9950024f86047549a38394d5bf16a01e6abe105f0c17bcdabb2</p>
+<main id="top">
+<!-- HERO -->
+<div class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <img class="hero-logo" src="img/icon-192.webp" width="84" height="84" alt="Port Alfred OnCall-logo">
+   <h1>Port Alfred <span>OnCall</span></h1>
+   <p class="lead af">Noodnommers, plaaslike besighede en ’n buurtklets op jou foon.</p>
+   <p class="lead en">Emergency numbers, local businesses and a community chat on your phone.</p>
+   <a class="play af" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="img/google-play-badge-af.png" width="646" height="192" alt="Kry dit op Google Play"></a>
+   <a class="play en" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="img/google-play-badge-en.png" width="564" height="168" alt="Get it on Google Play"></a>
+   <ul class="facts af"><li>Gratis</li><li>Android</li><li>Afrikaans en Engels</li></ul>
+   <ul class="facts en"><li>Free</li><li>Android</li><li>English and Afrikaans</li></ul>
+  </div>
+  <div class="hero-shot">
+   <div class="phone"><img class="af" src="img/skerm-tuis-af.webp" width="480" height="960" loading="eager" alt="OnCall se tuisskerm met noodnommers, kategorieë en die weer"><img class="en" src="img/skerm-tuis-en.webp" width="480" height="960" loading="eager" alt="OnCall home screen with emergency numbers, categories and the weather"></div>
+  </div>
+ </div>
+</div>
+
+<!-- WAT ONCALL DOEN -->
+<section id="wat">
+ <div class="wrap">
+  <h2 class="af">Wat doen OnCall?</h2>
+  <h2 class="en">What does OnCall do?</h2>
+  <p class="sub af">Port Alfred se plaaslike gids in een toep.</p>
+  <p class="sub en">Port Alfred’s local guide in one app.</p>
+
+  <div class="feat">
+   <div class="card f-card">
+    <div class="ph"><img class="af" src="img/skerm-tuis-af.webp" width="480" height="960" loading="lazy" alt="Tuisskerm met die brandweer, NSRI, sekuriteit en die polisie"><img class="en" src="img/skerm-tuis-en.webp" width="480" height="960" loading="lazy" alt="Home screen with the fire brigade, NSRI, security and the police"></div>
+    <div class="tx">
+     <h3 class="af">Noodnommers</h3>
+     <h3 class="en">Emergency numbers</h3>
+     <p class="af">Die brandweer, NSRI, sekuriteit en die polisie (10111) is op die tuisskerm sodat jy vinnig kan skakel.</p>
+     <p class="en">Fire brigade, NSRI, security and the police (10111) are on the home screen so you can dial quickly.</p>
+     <p class="small af">Die toep maak jou foon se skakelbord oop; dit plaas nie self die oproep nie.</p>
+     <p class="small en">The app opens your phone’s dialler; it does not place the call itself.</p>
     </div>
+   </div>
 
-    <div class="en">
-    <h2>Install the APK (Android)</h2>
-    <div class="step"><h3>1. Download</h3><p>Tap <b>Download APK direct (advanced)</b> above. The file <b>PortAlfredOnCall-0.4.24.apk</b> is downloaded.</p></div>
-    <div class="step"><h3>2. Allow unknown sources</h3><p>Open the downloaded file. If Android asks, tap <b>Settings</b> and turn on <b>Allow from this source</b> (Install unknown apps) for your browser or file manager. Then go back.</p></div>
-    <div class="step"><h3>3. Install</h3><p>Tap <b>Install</b>. If you already have OnCall, your settings are kept. Later versions are offered inside the app (“New version available”).</p></div>
+   <div class="card f-card">
+    <div class="ph"><img class="af" src="img/skerm-besighede-af.webp" width="480" height="960" loading="lazy" alt="Kategorie Verblyf met gastehuise, selfsorg en hotelle"><img class="en" src="img/skerm-besighede-en.webp" width="480" height="960" loading="lazy" alt="The Stay category with guest houses, self-catering and hotels"></div>
+    <div class="tx">
+     <h3 class="af">Plaaslike besighede</h3>
+     <h3 class="en">Local businesses</h3>
+     <p class="af">Deursoek kategorieë soos dienste, goedere, kos, eetplekke, uitstappies, verblyf en eiendom, en dan die subkategorieë daaronder.</p>
+     <p class="en">Browse categories such as services, goods, food, places to eat, outings, places to stay and property, then the sub-categories under each one.</p>
+     <p class="small af">Inskrywings kan ’n logo, foto’s, ’n beskrywing en maniere insluit om die besigheid te bel of op WhatsApp te kontak.</p>
+     <p class="small en">Listings can include a logo, photos, a description and ways to call or WhatsApp the business.</p>
     </div>
+   </div>
 
-    <div class="af">
-    <h2>Installeer die APK (Android)</h2>
-    <div class="step"><h3>1. Laai af</h3><p>Tik <b>Laai APK direk af (gevorderd)</b> hierbo. Die lêer <b>PortAlfredOnCall-0.4.24.apk</b> word afgelaai.</p></div>
-    <div class="step"><h3>2. Laat onbekende bronne toe</h3><p>Maak die afgelaaide lêer oop. As Android vra, tik <b>Instellings</b> en skakel <b>Laat van hierdie bron toe</b> (Installeer onbekende toeps) aan vir jou blaaier of lêerbestuurder. Gaan dan terug.</p></div>
-    <div class="step"><h3>3. Installeer</h3><p>Tik <b>Installeer</b>. As jy reeds OnCall het, bly jou instellings behoue. Latere weergawes word in die toep self aangebied (“Nuwe weergawe beskikbaar”).</p></div>
+   <div class="card f-card">
+    <div class="ph"><img class="af" src="img/skerm-klets-af.webp" width="480" height="960" loading="lazy" alt="Registrasieskerm vir die klets"><img class="en" src="img/skerm-klets-en.webp" width="480" height="960" loading="lazy" alt="Chat registration screen"></div>
+    <div class="tx">
+     <h3 class="af">Buurtklets</h3>
+     <h3 class="en">Community chat</h3>
+     <p class="af">Twee kletse: ’n sosiale klets vir alledaagse gesprekke en ’n sekuriteit/voorval-klets vir gemeenskapsbewustheid. Registreer op jou foon met ’n Suid-Afrikaanse selfoonnommer en ’n vertoonnaam (geen SMS word gestuur nie).</p>
+     <p class="en">Two chats: a social chat for everyday conversation and a security/incident chat for community awareness. Register on your phone with a South African mobile number and a display name (no SMS is sent).</p>
+     <p class="small af">In ’n noodgeval, bel altyd 10111 (SAPD). OnCall moniteer nie die klets nie.</p>
+     <p class="small en">In an emergency, always call 10111 (SAPS). OnCall does not monitor the chat.</p>
     </div>
+   </div>
+  </div>
 
-    <div class="warning-box">
-        <span class="en"><b>Verify:</b> the SHA-256 of the downloaded file must match the value above exactly.<br>Requires Android 9 or newer. Signed by PA Tax Practitioners (Pty) Ltd (certificate SHA-256 a74bc52c…65db).</span>
-        <span class="af"><b>Kontroleer:</b> die SHA-256 van die afgelaaide lêer moet presies ooreenstem met die waarde hierbo.<br>Vereis Android 9 of nuwer. Geteken deur PA Tax Practitioners (Pty) Ltd (sertifikaat SHA-256 a74bc52c…65db).</span>
-    </div>
+  <div class="extras">
+   <div class="card">
+    <h3 class="af"><span class="icon-dot"></span>Rollers</h3>
+    <h3 class="en"><span class="icon-dot"></span>Rollers</h3>
+    <p class="af">Die rollers bo-aan die tuisskerm en in die kategorieë en subkategorieë is advertensieplek vir plaaslike besighede.</p>
+    <p class="en">The rollers at the top of the home screen and in the categories and sub-categories are advertising space for local businesses.</p>
+   </div>
+   <div class="card">
+    <h3 class="af"><span class="icon-dot"></span>Gunstelinge</h3>
+    <h3 class="en"><span class="icon-dot"></span>Favourites</h3>
+    <p class="af">Stoor besighede as gunstelinge. Die lys bly op jou foon en word nie na ons bedieners gestuur nie.</p>
+    <p class="en">Save businesses to Favourites. The list stays on your phone and is not sent to our servers.</p>
+   </div>
+   <div class="card">
+    <h3 class="af"><span class="icon-dot"></span>Weer</h3>
+    <h3 class="en"><span class="icon-dot"></span>Weather</h3>
+    <p class="af">Die tuisskerm wys Port Alfred se weer van Open-Meteo. Die toep gebruik nie jou eie ligging vir die weer nie.</p>
+    <p class="en">The home screen shows Port Alfred weather from Open-Meteo. The app does not use your own location for the weather.</p>
+   </div>
+  </div>
+ </div>
+</section>
 
-    <div class="support">OnCall Port Alfred · PATAX (PA Tax Practitioners) · oncall@patax.co.za</div>
-    <script>
+<!-- VIR WIE -->
+<section class="who" id="vir-wie">
+ <div class="wrap">
+  <h2 class="af">Vir wie is dit?</h2>
+  <h2 class="en">Who is it for?</h2>
+  <p class="af">Vir inwoners van Port Alfred. Die toep is gratis: gewone gebruikers betaal nie om die gids of die klets te gebruik nie. Wissel tussen Afrikaans en Engels met die AF/EN-knoppie in die toep.</p>
+  <p class="en">For residents of Port Alfred. The app is free: ordinary users do not pay to use the directory or the chat. Switch between English and Afrikaans with the AF/EN button in the app.</p>
+  <a class="play af" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="img/google-play-badge-af.png" width="646" height="192" loading="lazy" alt="Kry dit op Google Play"></a>
+  <a class="play en" href="https://play.google.com/store/apps/details?id=za.co.portalfred.oncall"><img src="img/google-play-badge-en.png" width="564" height="168" loading="lazy" alt="Get it on Google Play"></a>
+ </div>
+</section>
 
-    function shareOnCall(e, lang){
-        var inWA = /WhatsApp/i.test(navigator.userAgent || '');
-        if (inWA || !navigator.share) return true;
-        e.preventDefault();
-        var href = e.currentTarget.getAttribute('href');
-        var text = (lang === 'af')
-            ? 'Kry OnCall Port Alfred: noodnommers, plaaslike besighede en die gemeenskapsklets op jou foon. Deel asseblief met almal in Port Alfred. https://payrollontherun.com/oncall?v=2'
-            : 'Get OnCall Port Alfred: emergency numbers, local businesses and the community chat on your phone. Please share to all in Port Alfred. https://payrollontherun.com/oncall?v=2';
-        navigator.share({ title: 'OnCall Port Alfred', text: text }).catch(function(){ window.location.href = href; });
-        return false;
-    }
-    function setLang(l){
-        document.body.classList.toggle('af', l==='af');
-        document.documentElement.lang = l;
-        document.getElementById('b-en').classList.toggle('on', l!=='af');
-        document.getElementById('b-af').classList.toggle('on', l==='af');
-        try { localStorage.setItem('oncall_lang', l); } catch(e) {}
-    }
-    try { if (localStorage.getItem('oncall_lang')==='af') setLang('af'); } catch(e) {}
-    </script>
+<!-- BESIGHEDE -->
+<section id="adverteer">
+ <div class="wrap">
+  <h2 class="af">Vir besighede: adverteer op die rollers</h2>
+  <h2 class="en">For businesses: advertise on the rollers</h2>
+  <p class="sub af">Plaaslike besighede kan op OnCall adverteer.</p>
+  <p class="sub en">Local businesses can advertise on OnCall.</p>
+
+  <div class="biz">
+   <div>
+  <div class="prices">
+   <div class="card price">
+    <div class="t af">Tuisblad-roller</div><div class="t en">Home page roller</div>
+    <p class="amt">R1 500 <small class="af">per maand</small><small class="en">per month</small></p>
+    <p class="d af">Op die tuisskerm.</p>
+    <p class="d en">On the home screen.</p>
+   </div>
+   <div class="card price">
+    <div class="t af">Kategorie-roller</div><div class="t en">Category roller</div>
+    <p class="amt">R750 <small class="af">per maand</small><small class="en">per month</small></p>
+    <p class="d af">In ’n kategorie, soos Verblyf of Eetplekke.</p>
+    <p class="d en">In a category, such as Stay or Eats.</p>
+   </div>
+   <div class="card price">
+    <div class="t af">Subkategorie-roller</div><div class="t en">Sub-category roller</div>
+    <p class="amt">R350 <small class="af">per maand</small><small class="en">per month</small></p>
+    <p class="d af">In ’n subkategorie, soos Hotelle.</p>
+    <p class="d en">In a sub-category, such as Hotels.</p>
+   </div>
+  </div>
+  <p class="note af">Inleidingspryse per maand. Die prys kan in die toekoms styg. Jy kan ook in die toep by “Adverteer op OnCall” aansoek doen. As ’n plasing betaling vereis, word die betaling deur Paystack afgehandel.</p>
+  <p class="note en">Introductory prices per month. In future the price may increase. You can also apply in the app under “Advertise on OnCall”. If a placement requires payment, checkout is completed through Paystack.</p>
+  <a class="btn af" href="mailto:oncall@patax.co.za?subject=Adverteer%20op%20OnCall">E-pos oncall@patax.co.za</a>
+  <a class="btn en" href="mailto:oncall@patax.co.za?subject=Advertise%20on%20OnCall">Email oncall@patax.co.za</a>
+   </div>
+   <figure style="margin:0">
+    <div class="biz-shot"><img class="af" src="img/skerm-roller-af.webp" width="480" height="261" loading="lazy" alt="Die roller bo-aan die tuisskerm"><img class="en" src="img/skerm-roller-en.webp" width="480" height="261" loading="lazy" alt="The roller at the top of the home screen"></div>
+    <figcaption class="cap"><span class="af">Skermskoot: die roller bo-aan die tuisskerm.</span><span class="en">Screenshot: the roller at the top of the home screen.</span></figcaption>
+   </figure>
+  </div>
+ </div>
+</section>
+
+<!-- GEVORDERD -->
+<section id="gevorderd" style="padding-top:0">
+ <div class="wrap">
+  <details>
+   <summary><span class="af">Gevorderd: laai die APK direk af</span><span class="en">Advanced: download the APK directly</span></summary>
+   <p class="af">Gebruik verkieslik Google Play hierbo. Die direkte aflaai is vir gevorderde gebruikers.</p>
+   <p class="en">Please use Google Play above. The direct download is for advanced users.</p>
+   <p><strong>Android 0.4.24 (versionCode 36)</strong></p>
+   <a class="apk" href="https://github.com/pzpieterse/payrollontherun/releases/download/v0.4.24-oncall/PortAlfredOnCall-0.4.24.apk"><span class="af">Laai APK direk af (gevorderd)</span><span class="en">Download APK direct (advanced)</span></a>
+   <p><span class="af">Grootte: 11,9 MB · SHA-256:</span><span class="en">Size: 11.9 MB · SHA-256:</span></p>
+   <p class="sha">52e046a458a9f9950024f86047549a38394d5bf16a01e6abe105f0c17bcdabb2</p>
+   <ol class="af">
+    <li>As hierdie blad in WhatsApp oopgemaak het, maak dit in jou blaaier oop.</li>
+    <li>Tik <b>Laai APK direk af (gevorderd)</b>. Die lêer <b>PortAlfredOnCall-0.4.24.apk</b> word afgelaai.</li>
+    <li>Maak die afgelaaide lêer oop. As Android vra, tik <b>Instellings</b> en skakel <b>Laat van hierdie bron toe</b> (Installeer onbekende toeps) aan vir jou blaaier of lêerbestuurder. Gaan dan terug.</li>
+    <li>Tik <b>Installeer</b>. As jy reeds OnCall het, bly jou instellings behoue. Latere weergawes word in die toep self aangebied (“Nuwe weergawe beskikbaar”).</li>
+   </ol>
+   <ol class="en">
+    <li>If this page opened inside WhatsApp, open it in your browser.</li>
+    <li>Tap <b>Download APK direct (advanced)</b>. The file <b>PortAlfredOnCall-0.4.24.apk</b> is downloaded.</li>
+    <li>Open the downloaded file. If Android asks, tap <b>Settings</b> and turn on <b>Allow from this source</b> (Install unknown apps) for your browser or file manager. Then go back.</li>
+    <li>Tap <b>Install</b>. If you already have OnCall, your settings are kept. Later versions are offered inside the app (“New version available”).</li>
+   </ol>
+   <p class="af"><b>Kontroleer:</b> die SHA-256 van die afgelaaide lêer moet presies ooreenstem met die waarde hierbo. Vereis Android 9 of nuwer. Geteken deur PA Tax Practitioners (Pty) Ltd (sertifikaat SHA-256 a74bc52c…65db).</p>
+   <p class="en"><b>Verify:</b> the SHA-256 of the downloaded file must match the value above exactly. Requires Android 9 or newer. Signed by PA Tax Practitioners (Pty) Ltd (certificate SHA-256 a74bc52c…65db).</p>
+  </details>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <p><strong>Port Alfred OnCall</strong> · PA Tax Practitioners (Pty) Ltd (PATAX)</p>
+  <p class="af"><a href="/oncall/privacy.html">Privaatheidsbeleid</a> · <a href="/oncall/delete.html">Skrap jou Klets-data</a></p>
+  <p class="en"><a href="/oncall/privacy.html">Privacy policy</a> · <a href="/oncall/delete.html">Delete your Klets data</a></p>
+  <p class="af">Advertensies: <a href="mailto:oncall@patax.co.za">oncall@patax.co.za</a> · Hulp: <a href="mailto:support@payrollontherun.com">support@payrollontherun.com</a></p>
+  <p class="en">Advertising: <a href="mailto:oncall@patax.co.za">oncall@patax.co.za</a> · Support: <a href="mailto:support@payrollontherun.com">support@payrollontherun.com</a></p>
+  <a class="share af" href="https://wa.me/?text=Kry%20Port%20Alfred%20OnCall%3A%20noodnommers%2C%20plaaslike%20besighede%20en%20%E2%80%99n%20buurtklets%20op%20jou%20foon.%20Gratis%20op%20Google%20Play.%20https%3A%2F%2Fpayrollontherun.com%2Foncall%2F">Deel op WhatsApp</a>
+  <a class="share en" href="https://wa.me/?text=Get%20Port%20Alfred%20OnCall%3A%20emergency%20numbers%2C%20local%20businesses%20and%20a%20community%20chat%20on%20your%20phone.%20Free%20on%20Google%20Play.%20https%3A%2F%2Fpayrollontherun.com%2Foncall%2F">Share on WhatsApp</a>
+ </div>
+</footer>
+
+<script>
+var T={af:'Port Alfred OnCall – noodnommers, plaaslike besighede en buurtklets',en:'Port Alfred OnCall – emergency numbers, local businesses and community chat'};
+function applyLang(l){
+ if(l!=='en')l='af';
+ var h=document.documentElement;h.setAttribute('data-lang',l);h.lang=l;document.title=T[l];
+}
+function setLang(l){
+ applyLang(l);
+ try{localStorage.setItem('oncall_lang',l==='en'?'en':'af');}catch(e){}
+}
+applyLang(document.documentElement.getAttribute('data-lang'));
+</script>
 </body>
 </html>
