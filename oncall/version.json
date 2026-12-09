@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "android": {
-    "version": "0.4.31",
-    "versionCode": 48,
-    "url": "https://github.com/pzpieterse/payrollontherun/releases/download/v0.4.31-oncall/PortAlfredOnCall-0.4.31.apk",
-    "sha256": "e93d912993571bb388c3069d9ee1aa9e72e9d1e6169a469ab9cb7b2890a98bff",
+    "version": "0.4.33",
+    "versionCode": 50,
+    "url": "https://github.com/pzpieterse/payrollontherun/releases/download/v0.4.33-oncall/PortAlfredOnCall-0.4.33.apk",
+    "sha256": "9b15e4b6a3a1666de11fec4947de0fac8150e88eb61eb259e7e2286cdd66f916",
     "debugBuild": false
   },
   "page": "https://payrollontherun.com/oncall/"
