@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "android": {
-    "version": "0.4.37",
-    "versionCode": 58,
-    "url": "https://github.com/pzpieterse/payrollontherun/releases/download/v0.4.37-hbp-oncall/HartbeespoortOnCall-0.4.37.apk",
-    "sha256": "65b85820daa6db20e17847f704d89d069d4fb0f03d62139190224dc3d2507092",
+    "version": "0.4.38",
+    "versionCode": 60,
+    "url": "https://github.com/pzpieterse/payrollontherun/releases/download/v0.4.38-hbp-oncall/HartbeespoortOnCall-0.4.38.apk",
+    "sha256": "431ac37fde4fda321d0577ed9f0d5a225ea25a71efb701aa2a3f3c5ed18ea7b7",
     "debugBuild": false
   },
   "page": "https://payrollontherun.com/oncall/hbp/"
