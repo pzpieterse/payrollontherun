@@ -23,15 +23,15 @@
    ===================================================================== */
 window.YOUTUBE_VIDEOS = {
   pa: {   // Port Alfred OnCall  (https://payrollontherun.com/oncall/help/)
-    "hoof-app": { af: "", en: "" },                   // Main App
-    "paniek": { af: "", en: "" },                     // Panic Button
-    "noodnommers": { both: "" },                      // Emergency Numbers
-    "dienste": { both: "" },                          // Local Services
-    "klets": { both: "" },                            // Chat
+    "hoof-app": { af: "vS-kgdYT4B8", en: "DgJdk9Y1UoE" },                   // Main App
+    "paniek": { af: "Tk0ngY5NgOk", en: "Swtszr_JoLA" },                     // Panic Button
+    "noodnommers": { both: "CaWQkLAKyTI" },                      // Emergency Numbers
+    "dienste": { both: "li3hOZt8Bko" },                          // Local Services
+    "klets": { both: "iHx-A4sYE2Y" },                            // Chat
   },
   hbp: {   // Hartbeespoort OnCall  (https://payrollontherun.com/oncall/hbp/help/)
-    "hoof-app": { af: "", en: "" },                   // Main App
-    "paniek": { af: "", en: "" },                     // Panic Button
+    "hoof-app": { af: "C4wvMq9FHO0", en: "8Q--dwNZONE" },                   // Main App
+    "paniek": { af: "pKK4jfC0Mas", en: "" },                     // Panic Button
     "noodnommers": { both: "" },                      // Emergency Numbers
     "dienste": { both: "" },                          // Local Services
     "klets": { both: "" },                            // Chat
