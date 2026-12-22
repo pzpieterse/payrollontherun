@@ -31,9 +31,9 @@ window.YOUTUBE_VIDEOS = {
   },
   hbp: {   // Hartbeespoort OnCall  (https://payrollontherun.com/oncall/hbp/help/)
     "hoof-app": { af: "C4wvMq9FHO0", en: "8Q--dwNZONE" },                   // Main App
-    "paniek": { af: "pKK4jfC0Mas", en: "" },                     // Panic Button
-    "noodnommers": { both: "" },                      // Emergency Numbers
-    "dienste": { both: "" },                          // Local Services
-    "klets": { both: "" },                            // Chat
+    "paniek": { af: "pKK4jfC0Mas", en: "OsGjv7TyRhY" },                     // Panic Button
+    "noodnommers": { both: "cmmZxdA0XvQ" },                      // Emergency Numbers
+    "dienste": { both: "6YdksB_RskM" },                          // Local Services
+    "klets": { both: "n4FoYLcVM1s" },                            // Chat
   },
 };
