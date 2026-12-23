@@ -23,14 +23,14 @@
    ===================================================================== */
 window.YOUTUBE_VIDEOS = {
   pa: {   // Port Alfred OnCall  (https://payrollontherun.com/oncall/help/)
-    "hoof-app": { af: "vS-kgdYT4B8", en: "DgJdk9Y1UoE" },                   // Main App
-    "paniek": { af: "Tk0ngY5NgOk", en: "Swtszr_JoLA" },                     // Panic Button
-    "noodnommers": { both: "CaWQkLAKyTI" },                      // Emergency Numbers
-    "dienste": { both: "li3hOZt8Bko" },                          // Local Services
-    "klets": { both: "iHx-A4sYE2Y" },                            // Chat
+    "hoof-app": { af: "vS-kgdYT4B8", en: "R12MZ2u8U1Y" },                   // Main App
+    "paniek": { af: "Tk0ngY5NgOk", en: "mutEBLW8UaM" },                     // Panic Button
+    "noodnommers": { both: "ZJVi6whIJEw" },                      // Emergency Numbers
+    "dienste": { both: "-QPrCBP2jJY" },                          // Local Services
+    "klets": { both: "j-C9TTJ6ufI" },                            // Chat
   },
   hbp: {   // Hartbeespoort OnCall  (https://payrollontherun.com/oncall/hbp/help/)
-    "hoof-app": { af: "C4wvMq9FHO0", en: "8Q--dwNZONE" },                   // Main App
+    "hoof-app": { af: "C4wvMq9FHO0", en: "tz-aFyyTI5w" },                   // Main App
     "paniek": { af: "pKK4jfC0Mas", en: "OsGjv7TyRhY" },                     // Panic Button
     "noodnommers": { both: "cmmZxdA0XvQ" },                      // Emergency Numbers
     "dienste": { both: "6YdksB_RskM" },                          // Local Services
